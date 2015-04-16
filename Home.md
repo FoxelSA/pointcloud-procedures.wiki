@@ -38,7 +38,7 @@ pointcloud-procedures has been tested on Ubuntu 14.04 LTS and comes with the fol
 
 Clone the repository using the following command:
 
-    $ git clone --recursive https://github.com/F0x06/pointcloud-procedures.git
+    $ git clone --recursive https://github.com/FoxelSA/pointcloud-procedures.git
 
 Cd to cloned repository
 
